@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DeepInspect at SwitchOn - Neil Trini Lasrado</title>
+<meta name="description" content="A case study by Neil Trini Lasrado: leading product for DeepInspect Edge, Train and Cloud, SwitchOn's AI visual inspection for factory lines, since 2022.">
+<meta name="author" content="Neil Trini Lasrado">
+<link rel="canonical" href="https://neillasrado.github.io/work/switchon/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="text/plain" title="llms.txt" href="/llms.txt">
+<meta name="theme-color" content="#FFFFFF">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Neil Trini Lasrado">
+<meta property="og:title" content="DeepInspect at SwitchOn - Neil Trini Lasrado">
+<meta property="og:description" content="A case study by Neil Trini Lasrado: leading product for DeepInspect Edge, Train and Cloud, SwitchOn's AI visual inspection for factory lines, since 2022.">
+<meta property="og:url" content="https://neillasrado.github.io/work/switchon/">
+<meta property="og:image" content="https://neillasrado.github.io/images/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Neil Trini Lasrado, Head of Product at SwitchOn">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@neillasrado">
+<meta name="twitter:creator" content="@neillasrado">
+<meta name="twitter:title" content="DeepInspect at SwitchOn - Neil Trini Lasrado">
+<meta name="twitter:description" content="A case study by Neil Trini Lasrado: leading product for DeepInspect Edge, Train and Cloud, SwitchOn's AI visual inspection for factory lines, since 2022.">
+<meta name="twitter:image" content="https://neillasrado.github.io/images/og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet" />
+<style>
+body{margin:0;background:#FFFFFF}
+.pg{--ink:#111111;--mut:#555B63;--rule:#E3E5E8;background:#FFFFFF;color:var(--ink);font:400 18px/1.65 'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;min-height:100vh;overflow-x:hidden;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+.pg *{box-sizing:border-box}
+:where(.pg p,.pg h1,.pg h2,.pg h3,.pg ul,.pg ol,.pg dl,.pg dd,.pg dt,.pg figure,.pg blockquote){margin:0;padding:0}
+:where(.pg ul,.pg ol){list-style:none}
+:where(.pg a){color:var(--ac);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+:where(.pg a:hover){color:var(--ink)}
+.pg a:focus-visible{outline:2px solid var(--ac);outline-offset:3px;border-radius:2px}
+.serif{font-family:'Newsreader',Georgia,'Times New Roman',serif;font-optical-sizing:auto}
+.mut{color:var(--mut)}
+.wrap{max-width:1112px;margin:0 auto;padding-left:clamp(16px,4vw,48px);padding-right:clamp(16px,4vw,48px)}
+.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#FFFFFF;padding:12px 16px;z-index:10}
+.skip:focus{left:8px;top:8px;color:#FFFFFF}
+.top{border-bottom:1px solid var(--rule)}
+.top nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 24px;padding-top:10px;padding-bottom:10px}
+.mark{display:inline-flex;align-items:center;min-height:44px;font:500 21px/1.2 'Newsreader',Georgia,serif;color:var(--ink);text-decoration:none;letter-spacing:-.005em}
+.navl{display:flex;flex-wrap:wrap;gap:0 24px}
+.navl a{display:inline-flex;align-items:center;min-height:44px;min-width:44px;font-size:16px;color:var(--mut);text-decoration:none}
+.navl a:hover{color:var(--ink);text-decoration:underline}
+.navl a[aria-current]{color:var(--ink)}
+.sec{border-top:1px solid var(--rule);padding:clamp(48px,6.5vw,88px) 0}
+.cols{display:grid;grid-template-columns:232px minmax(0,720px);column-gap:64px;align-items:start}
+.h2{font:400 30px/1.15 'Newsreader',Georgia,serif;letter-spacing:-.01em}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;background:var(--ac);color:#FFFFFF;font:500 17px/1 'Inter',system-ui,sans-serif;text-decoration:none;border-radius:3px;border:1px solid var(--ac)}
+.btn:hover{background:var(--ink);border-color:var(--ink);color:#FFFFFF}
+.btn.alt{background:#FFFFFF;color:var(--ac)}
+.btn.alt:hover{background:#FFFFFF;border-color:var(--ink);color:var(--ink)}
+.pg .btn:focus-visible{outline-offset:3px}
+.links{display:flex;flex-wrap:wrap;align-items:center;gap:8px 28px;margin-top:28px}
+.links a:not(.btn){display:inline-flex;align-items:center;min-height:44px;font-size:17px}
+.say{font:400 clamp(24px,2.5vw,30px)/1.35 'Newsreader',Georgia,serif;letter-spacing:-.005em;max-width:24em}
+.foot{border-top:1px solid var(--rule)}
+.foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 32px;padding-top:28px;padding-bottom:40px;font-size:15px;color:var(--mut)}
+.facts{margin-top:22px;border-top:1px solid var(--rule)}
+.facts li{border-bottom:1px solid var(--rule);padding:11px 0;font-size:16px;line-height:1.55}
+.facts b{font-weight:600}
+@media (prefers-reduced-motion: no-preference){
+.btn,.navl a{transition:color .15s,background-color .15s,border-color .15s}
+}
+@media (max-width:860px){
+.pg{font-size:17px}
+.cols{grid-template-columns:minmax(0,1fr);row-gap:20px}
+.h2{font-size:27px}
+}
+
+.crumb{display:flex;flex-wrap:wrap;align-items:center;gap:0 10px;font-size:16px;color:var(--mut)}
+.crumb a{display:inline-flex;align-items:center;min-height:44px;color:var(--mut)}
+.crumb a:hover{color:var(--ink)}
+.ahead{padding:clamp(14px,2vw,24px) 0 clamp(40px,5vw,64px)}
+.kick{margin-top:clamp(16px,2.6vw,36px);font-size:17px;color:var(--mut)}
+.ahead h1{margin-top:10px;font:400 clamp(40px,5.6vw,72px)/1.03 'Newsreader',Georgia,serif;letter-spacing:-.02em}
+.stand{margin-top:22px;font:400 clamp(22px,2.3vw,28px)/1.38 'Newsreader',Georgia,serif;max-width:27em}
+.by{margin-top:22px;font-size:16px;color:var(--mut)}
+.art{display:grid;grid-template-columns:minmax(0,700px) 248px;column-gap:72px;align-items:start;border-top:1px solid var(--rule);padding:clamp(36px,4.5vw,60px) 0 clamp(52px,6.5vw,88px)}
+.body h2{font:400 30px/1.15 'Newsreader',Georgia,serif;letter-spacing:-.01em;margin-top:clamp(40px,4.5vw,56px)}
+.body h2:first-child{margin-top:0}
+.body p{margin-top:14px}
+.body ul.built{margin-top:16px;border-top:1px solid var(--rule)}
+.body ul.built li{border-bottom:1px solid var(--rule);padding:12px 0}
+.body ul.built b{font-weight:600}
+.pull{margin:clamp(40px,4.5vw,56px) 0 0;padding-left:22px;border-left:2px solid var(--ac)}
+.pull p{margin:0;font:italic 400 clamp(26px,2.9vw,34px)/1.25 'Newsreader',Georgia,serif}
+.pull footer{margin-top:10px;font-size:16px;color:var(--mut)}
+.side h2{font:italic 400 21px/1.3 'Newsreader',Georgia,serif;padding-bottom:10px;border-bottom:1px solid var(--rule)}
+.side dl div{border-bottom:1px solid var(--rule);padding:12px 0}
+.side dt{font-size:15px;color:var(--mut)}
+.side dd{font-size:17px;line-height:1.45;font-weight:500;margin-top:1px}
+.src{margin-top:16px}
+.src li{border-bottom:1px solid var(--rule);padding:13px 0}
+.src li:first-child{border-top:1px solid var(--rule)}
+.src a{display:inline-block;padding:6px 0;margin:-6px 0}
+.src .m{display:block;font-size:16px;color:var(--mut)}
+.pn{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 32px;border-top:1px solid var(--rule)}
+.pn a{display:block;padding:22px 0 26px;text-decoration:none;color:var(--ink);min-height:44px}
+.pn a.nx{text-align:right}
+.pn .l{display:block;font-size:15px;color:var(--mut)}
+.pn .n{display:block;font:400 24px/1.25 'Newsreader',Georgia,serif;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;text-decoration-color:#B9BEC6}
+.pn a:hover .n{color:var(--ac);text-decoration-color:var(--ac)}
+@media (max-width:980px){
+.art{grid-template-columns:minmax(0,1fr);row-gap:40px}
+.side{order:-1;max-width:700px}
+}
+@media (max-width:560px){
+.pn{grid-template-columns:minmax(0,1fr)}
+.pn a.nx{text-align:left;border-top:1px solid var(--rule)}
+}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "DeepInspect at SwitchOn", "description": "A case study by Neil Trini Lasrado: leading product for DeepInspect Edge, Train and Cloud, SwitchOn's AI visual inspection for factory lines, since 2022.", "url": "https://neillasrado.github.io/work/switchon/", "mainEntityOfPage": "https://neillasrado.github.io/work/switchon/", "image": "https://neillasrado.github.io/images/og.png", "dateModified": "2026-11-30", "inLanguage": "en-GB", "author": {"@id": "https://neillasrado.github.io/#person", "@type": "Person", "name": "Neil Trini Lasrado", "url": "https://neillasrado.github.io/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://neillasrado.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Case studies", "item": "https://neillasrado.github.io/#work"}, {"@type": "ListItem", "position": 3, "name": "DeepInspect at SwitchOn", "item": "https://neillasrado.github.io/work/switchon/"}]}</script>
+</head>
+<body>
+<div class="pg" style="--ac: #1F3A8A">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+<nav aria-label="Main" class="wrap">
+<a class="mark" href="/">Neil Trini Lasrado</a>
+<div class="navl">
+<a href="/#work">Work</a>
+<a href="/#speaking">Speaking</a>
+<a href="/#writing">Writing</a>
+<a href="/now/">Now</a>
+<a href="/#contact">Contact</a>
+</div>
+</nav>
+</header>
+<main id="main">
+<article>
+<header class="ahead">
+<div class="wrap">
+<nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/#work">Case studies</a></nav>
+<p class="kick">Case study</p>
+<h1>DeepInspect at SwitchOn</h1>
+<p class="stand">Since August 2022 I have led product for DeepInspect, SwitchOn's AI machine vision that inspects what comes off factory lines.</p>
+<p class="by">By Neil Trini Lasrado, Head of Product at SwitchOn. 2022 to now.</p>
+</div>
+</header>
+
+<div class="wrap">
+<div class="art">
+<div class="body">
+<h2>Context</h2>
+<p>SwitchOn is a Bengaluru company that makes DeepInspect, AI machine vision for manufacturing. It checks every unit on a factory line and rejects the ones with defects.</p>
+<p>DeepInspect comes in three parts: Edge, Train and Cloud.</p>
+
+<h2>The problem</h2>
+<p>A vision system that works in a demo still has to earn a plant's trust on every shift. Making inspection that a plant can rely on, line after line, is the problem I work on.</p>
+
+<h2>What I did</h2>
+<p>SwitchOn hired me as Head of Product in August 2022, and I own all three parts of DeepInspect. Day to day that means working with cameras, optics, lighting and anomaly detection.</p>
+<p>The product is built by SwitchOn's engineering team. My part is the product itself across Edge, Train and Cloud.</p>
+
+<h2>Outcome</h2>
+<ul class="built">
+<li>SwitchOn publishes <b>17 customers</b> on its <a href="https://trust.switchon.io/trusted-by">trust centre</a>.</li>
+<li>They include <b>Unilever, Procter &amp; Gamble, Hyundai, Bosch, Maruti Suzuki and ITC</b>.</li>
+<li>Forbes India wrote about the company in <a href="https://www.forbesindia.com/article/take-one-big-story-of-the-day/how-switchon-automates-quality-check-on-the-factory-floor/84705/1">How SwitchOn automates quality check on the factory floor</a>.</li>
+</ul>
+<p>These are the company's customers and the whole team's result. This page keeps to what SwitchOn has made public.</p>
+
+<h2 id="sources">Sources</h2>
+<ul class="src">
+<li><a href="https://trust.switchon.io/trusted-by">Trusted by: SwitchOn's published customers</a><span class="m">SwitchOn trust centre</span></li>
+<li><a href="https://www.forbesindia.com/article/take-one-big-story-of-the-day/how-switchon-automates-quality-check-on-the-factory-floor/84705/1">How SwitchOn automates quality check on the factory floor</a><span class="m">Forbes India</span></li>
+<li><a href="https://switchon.io">SwitchOn</a><span class="m">Company website</span></li>
+<li><a href="https://www.linkedin.com/in/neillasrado/">My role and dates</a><span class="m">LinkedIn</span></li>
+</ul>
+</div>
+
+<aside class="side" aria-labelledby="facts-h">
+<h2 id="facts-h">In brief</h2>
+<dl>
+<div><dt>Role</dt><dd>Head of Product</dd></div>
+<div><dt>Years</dt><dd>August 2022 to now</dd></div>
+<div><dt>Organisation</dt><dd>SwitchOn, Bengaluru</dd></div>
+<div><dt>Product</dt><dd>DeepInspect Edge, Train and Cloud</dd></div>
+<div><dt>Published customers</dt><dd>17, on <a href="https://trust.switchon.io/trusted-by">the trust centre</a></dd></div>
+</dl>
+</aside>
+</div>
+<nav class="pn" aria-label="More case studies">
+<a class="pv" href="/#work"><span class="l">Back to</span><span class="n">All case studies</span></a>
+<a class="nx" href="/work/bloomstack/"><span class="l">Next case study</span><span class="n">Track and trace at Bloomstack</span></a>
+</nav>
+</div>
+</article>
+
+<section class="sec" id="contact" aria-labelledby="contact-h">
+<div class="wrap">
+<h2 class="h2" id="contact-h">Contact</h2>
+<p class="say" style="margin-top: 16px">I'm open to talking about product for manufacturing and AI vision, about building on Frappe and ERPNext, and about speaking at your event.</p>
+<div class="links">
+<a class="btn" href="https://calendly.com/meet_neil/book">Book a call</a>
+<a href="/#work">All case studies</a>
+<a href="/">Home</a>
+</div>
+</div>
+</section>
+</main>
+
+<footer class="foot">
+<div class="wrap">
+<span>© 2026 Neil Trini Lasrado, also known as Neil Lasrado</span>
+<span>Last updated 30 Nov 2026. Figures as of Nov 2026.</span>
+</div>
+</footer>
+</div>
+</body>
+</html>

@@ -6,8 +6,14 @@ Facts on this site link to primary sources (GitHub, Frappe's blog and forum, Swi
 
 ## Pages
 
-- [Home](https://neillasrado.github.io/): profile, selected work, career, writing, talks and contact
+The site is written in Neil's first person. The home page ends with a third-person bio for event organisers.
+
+- [Home](https://neillasrado.github.io/): profile, case studies, community and speaking, writing, career, organiser bio and contact
+- [Now](https://neillasrado.github.io/now/): what he is working on, dated
+- [SwitchOn DeepInspect](https://neillasrado.github.io/work/switchon/): case study of his work as Head of Product on AI visual inspection for manufacturing
+- [Bloomstack track and trace](https://neillasrado.github.io/work/bloomstack/): case study of leading Bloomstack's India team and its track-and-trace and compliance product
 - [ERPNext Schools](https://neillasrado.github.io/work/erpnext-schools/): case study of the school ERP he built at Frappe and merged into ERPNext in 2016
+- [Pranali](https://neillasrado.github.io/work/pranali/): case study of the ERP for Rotaract districts he built and ran alone from 2015 to 2023
 
 ## Key facts with sources
 
