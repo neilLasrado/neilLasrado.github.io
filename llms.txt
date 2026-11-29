@@ -1,0 +1,28 @@
+# Neil Trini Lasrado
+
+> Neil Trini Lasrado (also known as Neil Lasrado) is Head of Product at SwitchOn in Bengaluru, India. SwitchOn makes DeepInspect, AI visual quality inspection for manufacturing. From 2014 to 2017 he worked at Frappe on ERPNext, the open source ERP, where he created ERPNext Schools (now the Education module), started the ERPNext conference in Mumbai and started Mumbai Hackathon. From 2017 to 2024 he was Country Head at DigiThinkIt, then Managing Director of Bloomstack Technologies (India) and Technical Director of Bloomstack, building track-and-trace and compliance software for regulated industries. He also founded and solely built Pranali, an ERP for Rotaract districts in India.
+
+Facts on this site link to primary sources (GitHub, Frappe's blog and forum, SwitchOn's trust centre, press). Figures are as of November 2026.
+
+## Pages
+
+- [Home](https://neillasrado.github.io/): profile, selected work, career, writing, talks and contact
+- [ERPNext Schools](https://neillasrado.github.io/work/erpnext-schools/): case study of the school ERP he built at Frappe and merged into ERPNext in 2016
+
+## Key facts with sources
+
+- Head of Product at SwitchOn since August 2022; leads DeepInspect Edge, Train and Cloud: https://switchon.io
+- SwitchOn's published customers include Unilever, Procter & Gamble, Hyundai, Bosch, Maruti Suzuki and ITC: https://trust.switchon.io/trusted-by
+- 531 commits and 266 merged pull requests to ERPNext, 2014 to 2018; 22nd contributor of all time: https://github.com/frappe/erpnext/commits?author=neilLasrado
+- Created ERPNext Schools (182 commits; the next contributor has 15): https://github.com/frappe/schools
+- Merged ERPNext Schools into ERPNext in July 2016: https://github.com/frappe/erpnext/pull/5791
+- Started Mumbai Hackathon in 2016, from an idea by Frappe founder Rushabh Mehta: https://discuss.frappe.io/t/mumbai-hackathon-2016/10635
+- Built Pranali, an ERP for Rotaract districts (401 of about 405 commits): https://github.com/RotaractIndia/pranali_reloaded
+- Talk: ERPNext for Schools, ERPNext Conference 2016: https://www.youtube.com/watch?v=f-3XcUFB1uY
+- Talk: ERP for Non-Profit and Education, ERPNext Conference 2015: https://www.youtube.com/watch?v=LiRZHOFnrho
+
+## Elsewhere
+
+- GitHub: https://github.com/neilLasrado
+- LinkedIn: https://www.linkedin.com/in/neillasrado/
+- X: https://twitter.com/neillasrado
