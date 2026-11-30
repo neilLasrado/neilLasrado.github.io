@@ -30,5 +30,5 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://neillasrado.github.io/sitemap.xml
-Sitemap: https://neillasrado.github.io/sitemap.txt
+Sitemap: https://lasrado.net/sitemap.xml
+Sitemap: https://lasrado.net/sitemap.txt

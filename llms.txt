@@ -6,13 +6,13 @@ The site is written in Neil's first person. Every factual claim links to a publi
 
 ## Pages
 
-- [Home](https://neillasrado.github.io/): profile, case studies, how I work, writing and talks, career and contact
-- [Now](https://neillasrado.github.io/now/): what he is working on, dated
-- [DeepInspect at SwitchOn](https://neillasrado.github.io/work/switchon/): his work as Head of Product on AI visual inspection, since August 2022
-- [Track and trace at Bloomstack](https://neillasrado.github.io/work/bloomstack/): running the India tech team for DigiThinkIt and Bloomstack, 2017 to 2022
-- [ERPNext Schools](https://neillasrado.github.io/work/erpnext-schools/): the school ERP he started at Frappe in 2015 and merged into ERPNext in July 2016
-- [ERPNext, the conference and Mumbai Hackathon](https://neillasrado.github.io/work/erpnext/): his ERPNext core work, the ERPNext Conference 2014 to 2016 and the first Mumbai Hackathon
-- [Pranali](https://neillasrado.github.io/work/pranali/): the Rotaract District 3140 ERP he rebuilt on the Frappe framework in 2015
+- [Home](https://lasrado.net/): profile, case studies, how I work, writing and talks, career and contact
+- [Now](https://lasrado.net/now/): what he is working on, dated
+- [DeepInspect at SwitchOn](https://lasrado.net/work/switchon/): his work as Head of Product on AI visual inspection, since August 2022
+- [Track and trace at Bloomstack](https://lasrado.net/work/bloomstack/): running the India tech team for DigiThinkIt and Bloomstack, 2017 to 2022
+- [ERPNext Schools](https://lasrado.net/work/erpnext-schools/): the school ERP he started at Frappe in 2015 and merged into ERPNext in July 2016
+- [ERPNext, the conference and Mumbai Hackathon](https://lasrado.net/work/erpnext/): his ERPNext core work, the ERPNext Conference 2014 to 2016 and the first Mumbai Hackathon
+- [Pranali](https://lasrado.net/work/pranali/): the Rotaract District 3140 ERP he rebuilt on the Frappe framework in 2015
 
 ## Common questions
 
