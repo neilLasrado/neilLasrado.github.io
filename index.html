@@ -69,14 +69,6 @@ body{margin:0;background:#FFFFFF}
 .h2{font-size:27px}
 }
 
-.hero{padding:clamp(40px,6vw,84px) 0 clamp(52px,6.5vw,92px)}
-.portrait{display:block;width:200px;max-width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;background:#FFFFFF}
-.hero h1{font:400 clamp(44px,5.4vw,68px)/1.04 'Newsreader',Georgia,serif;letter-spacing:-.02em}
-.role{margin-top:14px;font-size:19px;color:var(--mut)}
-.hero .say{margin-top:clamp(26px,3vw,38px)}
-.sum{margin-top:26px;font-size:17px;line-height:1.7;color:var(--mut)}
-.sum a{color:var(--mut)}
-.sum a:hover{color:var(--ink)}
 .lede{font-size:18px;color:var(--mut)}
 .case{display:grid;grid-template-columns:232px minmax(0,720px);column-gap:64px;align-items:start;border-top:1px solid var(--rule);padding:clamp(30px,3.6vw,44px) 0}
 .work-head{padding-bottom:clamp(30px,3.6vw,44px)}
@@ -106,7 +98,6 @@ body{margin:0;background:#FFFFFF}
 .hiw h3{font:400 23px/1.3 'Newsreader',Georgia,serif;letter-spacing:-.005em}
 .hiw p{margin-top:8px;color:var(--mut);font-size:17px}
 @media (max-width:860px){
-.portrait{width:132px}
 .case{grid-template-columns:minmax(0,1fr);row-gap:8px}
 .case .meta{padding-top:0}
 .case .meta b{display:inline}
@@ -114,6 +105,18 @@ body{margin:0;background:#FFFFFF}
 .grp .y:empty{display:none}
 }
 .pg a:not(.btn):not(.mark):hover{color:#555B63;text-decoration-color:#555B63}.pg .btn:hover{background:#3A3F45;border-color:#3A3F45;color:#FFFFFF}.pg .btn.alt:hover{background:#F3F4F5;color:#111111}
+.hero{padding:clamp(40px,6vw,88px) 0 clamp(56px,7vw,104px)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,400px);column-gap:clamp(40px,6vw,96px);align-items:center}
+.eyebrow{font-size:17px;color:var(--mut)}
+.eyebrow a{color:var(--mut)}
+.hero h1{margin-top:14px;font:400 clamp(46px,6vw,78px)/1.02 'Newsreader',Georgia,serif;letter-spacing:-.025em}
+.hero .say{margin-top:clamp(22px,2.6vw,32px);max-width:22em}
+.prev{margin-top:22px;font-size:17px;color:var(--mut)}
+.prev a{color:var(--ink)}
+.hero .links{margin-top:30px}
+.hero-photo{margin:0;background:#F7F7F7}
+.hero-photo img{display:block;width:100%;height:auto}
+@media (max-width:860px){.hero-grid{grid-template-columns:minmax(0,1fr);row-gap:28px}.hero-photo{order:-1;max-width:240px}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfilePage", "url": "https://neillasrado.github.io/", "dateModified": "2026-11-30", "mainEntity": {"@type": "Person", "@id": "https://neillasrado.github.io/#person", "name": "Neil Trini Lasrado", "alternateName": "Neil Lasrado", "description": "Head of Product at SwitchOn, Bengaluru. Previously worked on ERPNext at Frappe and led engineering in India for Bloomstack.", "url": "https://neillasrado.github.io/", "image": "https://neillasrado.github.io/images/neil-400.jpg", "jobTitle": "Head of Product", "worksFor": {"@type": "Organization", "name": "SwitchOn", "legalName": "Abee Research Labs Pvt Ltd", "url": "https://switchon.io"}, "alumniOf": [{"@type": "Organization", "name": "Frappe Technologies", "url": "https://frappe.io"}, {"@type": "Organization", "name": "Bloomstack", "url": "https://github.com/Bloomstack"}], "address": {"@type": "PostalAddress", "addressLocality": "Bengaluru", "addressCountry": "IN"}, "knowsAbout": ["Product management", "AI visual inspection", "Machine vision", "ERPNext", "Frappe Framework", "Open source software", "Track and trace compliance"], "sameAs": ["https://github.com/neilLasrado", "https://www.linkedin.com/in/neillasrado/", "https://twitter.com/neillasrado"]}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "url": "https://neillasrado.github.io/", "name": "Neil Trini Lasrado"}</script>
@@ -135,14 +138,15 @@ body{margin:0;background:#FFFFFF}
 </header>
 <main id="main">
 <section class="hero" aria-label="Introduction">
-<div class="wrap cols">
-<img class="portrait" src="/images/neil-400.jpg?v=3" width="1200" height="1500" alt="Portrait of Neil Trini Lasrado" />
-<div>
+<div class="wrap hero-grid">
+<div class="hero-text">
+<p class="eyebrow">Head of Product at <a href="https://switchon.io">SwitchOn</a>, Bengaluru</p>
 <h1>Neil Trini Lasrado</h1>
-<p class="role">Head of Product at SwitchOn, Bengaluru</p>
-<p class="say">I started out in 2010 fixing PCs. I then spent the better part of a decade building open source ERP, first at Frappe and then at Bloomstack. Today I lead product for AI visual inspection on factory lines.</p>
-<p class="sum">At <a href="https://switchon.io">SwitchOn</a> we make DeepInspect, AI visual inspection for manufacturing. Before that I worked on <a href="https://github.com/frappe/erpnext">ERPNext</a> at Frappe, then ran the India tech team at Bloomstack. On the side I built and ran Pranali, an ERP for Rotaract District 3140 in Mumbai, from 2015 to 2023.</p>
+<p class="say">I started out in 2010 fixing PCs, spent the next decade building open source ERP at Frappe and Bloomstack, and now lead product for AI visual inspection on factory lines.</p>
+<p class="prev">Previously: <a href="/work/erpnext-schools/">ERPNext Schools at Frappe</a> · <a href="/work/bloomstack/">Bloomstack</a> · <a href="/work/pranali/">Pranali</a></p>
+<div class="links"><a class="btn" href="#work">See my work</a><a href="https://www.linkedin.com/in/neillasrado/">LinkedIn</a></div>
 </div>
+<figure class="hero-photo"><img src="/images/neil-hero.jpg" srcset="/images/neil-hero-520.jpg 520w, /images/neil-hero.jpg 1040w" sizes="(max-width: 860px) 260px, 400px" width="1040" height="1300" alt="Neil Trini Lasrado" /></figure>
 </div>
 </section>
 
