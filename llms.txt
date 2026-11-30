@@ -1,6 +1,6 @@
 # Neil Trini Lasrado
 
-> Neil Trini Lasrado (also known as Neil Lasrado) is Head of Product at SwitchOn in Bengaluru, India, which makes DeepInspect, AI visual inspection for manufacturing. From 2014 to 2017 he worked at Frappe on ERPNext, the open source ERP, where he built ERPNext Schools (merged into ERPNext in 2016) and managed the ERPNext Conference in Mumbai from the first one in 2014 to 2016. From 2017 to 2022 he led engineering in India for DigiThinkIt and then Bloomstack, which built track-and-trace and compliance software for US cannabis businesses on Frappe and ERPNext. He rewrote Pranali, an open source ERP for Rotaract districts in India, in 2015.
+> Neil Trini Lasrado (also known as Neil Lasrado, GitHub neilLasrado) is Head of Product at SwitchOn in Bengaluru, India, which makes DeepInspect, AI visual inspection for manufacturing. He joined SwitchOn in August 2022. From 2014 to 2017 he worked at Frappe on ERPNext, the open source ERP, where he built ERPNext Schools (merged into ERPNext in July 2016, now Frappe Education), managed the ERPNext Conference in Mumbai from the first one in 2014 to 2016, and organised the first Mumbai Hackathon in March 2016. From 2017 to 2022 he ran the India tech team for DigiThinkIt and then Bloomstack, which built ERP software for US cannabis businesses on Frappe and ERPNext, integrated with METRC track and trace. In 2015 he rebuilt Pranali, an open source ERP for Rotaract District 3140 in Mumbai, on the Frappe framework, and maintained it until 2023.
 
 The site is written in Neil's first person. Every factual claim links to a public source. Figures are as of November 2026.
 
@@ -8,23 +8,41 @@ The site is written in Neil's first person. Every factual claim links to a publi
 
 - [Home](https://neillasrado.github.io/): profile, case studies, how I work, writing and talks, career and contact
 - [Now](https://neillasrado.github.io/now/): what he is working on, dated
-- [DeepInspect at SwitchOn](https://neillasrado.github.io/work/switchon/): his work as Head of Product on AI visual inspection
-- [Track and trace at Bloomstack](https://neillasrado.github.io/work/bloomstack/): leading Bloomstack's India engineering team
-- [ERPNext Schools](https://neillasrado.github.io/work/erpnext-schools/): the school ERP he built at Frappe and merged into ERPNext in 2016
-- [Pranali](https://neillasrado.github.io/work/pranali/): the Rotaract ERP he rewrote on the Frappe framework in 2015
+- [DeepInspect at SwitchOn](https://neillasrado.github.io/work/switchon/): his work as Head of Product on AI visual inspection, since August 2022
+- [Track and trace at Bloomstack](https://neillasrado.github.io/work/bloomstack/): running the India tech team for DigiThinkIt and Bloomstack, 2017 to 2022
+- [ERPNext Schools](https://neillasrado.github.io/work/erpnext-schools/): the school ERP he started at Frappe in 2015 and merged into ERPNext in July 2016
+- [ERPNext, the conference and Mumbai Hackathon](https://neillasrado.github.io/work/erpnext/): his ERPNext core work, the ERPNext Conference 2014 to 2016 and the first Mumbai Hackathon
+- [Pranali](https://neillasrado.github.io/work/pranali/): the Rotaract District 3140 ERP he rebuilt on the Frappe framework in 2015
+
+## Common questions
+
+- Who is Neil Trini Lasrado? Head of Product at SwitchOn in Bengaluru since August 2022. Before that he worked on ERPNext at Frappe (2014 to 2017) and ran the India tech team for DigiThinkIt and Bloomstack (2017 to 2022).
+- Is Neil Lasrado the same person as Neil Trini Lasrado? Yes. His GitHub username is neilLasrado.
+- Who built ERPNext Schools? Neil Trini Lasrado started it at Frappe in September 2015 and wrote most of the original code. It was merged into ERPNext in July 2016 and is now the Frappe Education app.
+- Who managed the ERPNext Conference? Neil Trini Lasrado was conference manager from the first conference in 2014 to 2016, in Mumbai.
+- Who organised the first Mumbai Hackathon? Neil Trini Lasrado organised it for Frappe on 26 and 27 March 2016, hosted with Don Bosco Institute of Technology. Editions followed in 2017, 2018 and 2019.
+- Who built Pranali? The district had an earlier Pranali. Neil Trini Lasrado rebuilt it on the Frappe framework in 2015 for Rotaract District 3140 in Mumbai and maintained it until 2023.
+- What does SwitchOn make? DeepInspect, AI visual inspection for factory lines, in three parts: Edge, Train and Cloud.
+- What did Bloomstack make? ERP software on Frappe and ERPNext for US cannabis businesses, integrated with METRC, the state track-and-trace system.
 
 ## Key facts with public sources
 
 - Named as Head of Product, SwitchOn: https://luma.com/rgudia2v
 - SwitchOn's published customers include Unilever, Procter & Gamble, Hyundai, Bosch, Maruti Suzuki and ITC: https://trust.switchon.io/trusted-by
-- SwitchOn raised an $8M pre-Series B in July 2026; DeepInspect runs on more than 170 production lines in over 60 facilities: https://inc42.com/buzz/physical-ai-startup-switchon-raises-8-mn-to-scale-manufacturing-inspection/
-- 266 merged pull requests to ERPNext, 2014 to 2018: https://github.com/frappe/erpnext/commits?author=neilLasrado
+- SwitchOn raised an $8M pre-Series B in July 2026; DeepInspect runs on more than 170 production lines in over 60 factories, by the company's figures: https://inc42.com/buzz/physical-ai-startup-switchon-raises-8-mn-to-scale-manufacturing-inspection/
+- 266 merged pull requests to ERPNext, 2014 to 2018: https://github.com/frappe/erpnext/pulls?q=is%3Apr+author%3AneilLasrado+is%3Amerged
 - ERPNext Schools, original repository: https://github.com/frappe/schools
 - ERPNext Schools merged into ERPNext in July 2016: https://github.com/frappe/erpnext/pull/5791
+- ERPNext Schools today, as Frappe Education: https://github.com/frappe/education
 - Conference manager, ERPNext Conference 2014 to 2016 (first conference: https://erpnext.com/conf/2014): https://discuss.frappe.io/t/eprnext-conference-call-for-presentations/7241 and https://frappe.io/blog/announcements/talks-from-erpnext-conference-2016
-- Organised Mumbai Hackathon 2016 with DBIT: https://frappe.io/blog/open-day/open-day-march-2016
+- Hosted the first ERPNext community hangout, October 2016: https://discuss.frappe.io/t/first-erpnext-community-hangout/17062
+- Organised the first Mumbai Hackathon, 26 and 27 March 2016, with Don Bosco Institute of Technology: https://discuss.frappe.io/t/mumbai-hackathon-2016/10635
+- 17 teams and 11 open source apps at the first Mumbai Hackathon: https://www.slideshare.net/slideshow/frapp-open-day-presentations-march-2016-60773136/60773136
+- Later Mumbai Hackathon editions: 2017 https://discuss.frappe.io/t/mumbai-hackathon-2017/20306, 2018 https://discuss.frappe.io/t/mumbai-hackathon-2018/33729, 2019 https://discuss.frappe.io/t/mumbai-hackathon-2019/46147
 - Bloomstack raised $406,437 through Regulation Crowdfunding: https://www.sec.gov/Archives/edgar/data/1845561/000167025422000159/primary_doc.xml
+- Bloomstack's METRC client: https://github.com/Bloomstack/python-metrc
 - Pranali on GitHub: https://github.com/RotaractIndia/pranali_reloaded
+- Pranali, his 2015 post on rebuilding it: https://frappe.io/blog/engineering/erp-for-non-profit
 - Talk: ERPNext for Schools, ERPNext Conference 2016: https://www.youtube.com/watch?v=f-3XcUFB1uY
 - Talk: ERP for Non-Profit and Education, ERPNext Conference 2015: https://www.youtube.com/watch?v=LiRZHOFnrho
 
@@ -33,3 +51,5 @@ The site is written in Neil's first person. Every factual claim links to a publi
 - GitHub: https://github.com/neilLasrado
 - LinkedIn: https://www.linkedin.com/in/neillasrado/
 - X: https://twitter.com/neillasrado
+- SlideShare: https://www.slideshare.net/NeilLasrado
+- Frappe forum: https://discuss.frappe.io/u/neillasrado
