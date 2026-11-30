@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ERPNext Schools - Neil Trini Lasrado</title>
-<meta name="description" content="A case study by Neil Trini Lasrado: building ERPNext Schools at Frappe, running it at Shishuvan School and merging it into ERPNext as the Education module.">
+<meta name="description" content="How Neil Trini Lasrado built ERPNext Schools at Frappe, implemented it at Shishuvan School in Mumbai and merged it into ERPNext in 2016.">
 <meta name="author" content="Neil Trini Lasrado">
 <link rel="canonical" href="https://neillasrado.github.io/work/erpnext-schools/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -13,7 +13,7 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Neil Trini Lasrado">
 <meta property="og:title" content="ERPNext Schools - Neil Trini Lasrado">
-<meta property="og:description" content="A case study by Neil Trini Lasrado: building ERPNext Schools at Frappe, running it at Shishuvan School and merging it into ERPNext as the Education module.">
+<meta property="og:description" content="How Neil Trini Lasrado built ERPNext Schools at Frappe, implemented it at Shishuvan School in Mumbai and merged it into ERPNext in 2016.">
 <meta property="og:url" content="https://neillasrado.github.io/work/erpnext-schools/">
 <meta property="og:image" content="https://neillasrado.github.io/images/og.png">
 <meta property="og:image:width" content="1200">
@@ -23,9 +23,6 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@neillasrado">
 <meta name="twitter:creator" content="@neillasrado">
-<meta name="twitter:title" content="ERPNext Schools - Neil Trini Lasrado">
-<meta name="twitter:description" content="A case study by Neil Trini Lasrado: building ERPNext Schools at Frappe, running it at Shishuvan School and merging it into ERPNext as the Education module.">
-<meta name="twitter:image" content="https://neillasrado.github.io/images/og.png">
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet" />
@@ -46,19 +43,16 @@ body{margin:0;background:#FFFFFF}
 .top{border-bottom:1px solid var(--rule)}
 .top nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 24px;padding-top:10px;padding-bottom:10px}
 .mark{display:inline-flex;align-items:center;min-height:44px;font:500 21px/1.2 'Newsreader',Georgia,serif;color:var(--ink);text-decoration:none;letter-spacing:-.005em}
-.navl{display:flex;flex-wrap:wrap;gap:0 24px}
-.navl a{display:inline-flex;align-items:center;min-height:44px;min-width:44px;font-size:16px;color:var(--mut);text-decoration:none}
+.navl{display:flex;flex-wrap:wrap;gap:0 28px}
+.navl a{display:inline-flex;align-items:center;min-height:44px;font-size:16px;color:var(--mut);text-decoration:none}
 .navl a:hover{color:var(--ink);text-decoration:underline}
-.navl a[aria-current]{color:var(--ink)}
 .sec{border-top:1px solid var(--rule);padding:clamp(48px,6.5vw,88px) 0}
 .cols{display:grid;grid-template-columns:232px minmax(0,720px);column-gap:64px;align-items:start}
 .h2{font:400 30px/1.15 'Newsreader',Georgia,serif;letter-spacing:-.01em}
-.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;background:var(--ac);color:#FFFFFF;font:500 17px/1 'Inter',system-ui,sans-serif;text-decoration:none;border-radius:3px;border:1px solid var(--ac)}
-.btn:hover{background:var(--ink);border-color:var(--ink);color:#FFFFFF}
-.btn.alt{background:#FFFFFF;color:var(--ac)}
-.btn.alt:hover{background:#FFFFFF;border-color:var(--ink);color:var(--ink)}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;background:var(--ac);color:#FFFFFF;font:500 17px/1 'Inter',system-ui,sans-serif;text-decoration:none;border-radius:3px}
+.btn:hover{background:var(--ink);color:#FFFFFF}
 .pg .btn:focus-visible{outline-offset:3px}
-.links{display:flex;flex-wrap:wrap;align-items:center;gap:8px 28px;margin-top:28px}
+.links{display:flex;flex-wrap:wrap;align-items:center;gap:4px 28px;margin-top:28px}
 .links a:not(.btn){display:inline-flex;align-items:center;min-height:44px;font-size:17px}
 .say{font:400 clamp(24px,2.5vw,30px)/1.35 'Newsreader',Georgia,serif;letter-spacing:-.005em;max-width:24em}
 .foot{border-top:1px solid var(--rule)}
@@ -67,7 +61,7 @@ body{margin:0;background:#FFFFFF}
 .facts li{border-bottom:1px solid var(--rule);padding:11px 0;font-size:16px;line-height:1.55}
 .facts b{font-weight:600}
 @media (prefers-reduced-motion: no-preference){
-.btn,.navl a{transition:color .15s,background-color .15s,border-color .15s}
+.btn,.navl a{transition:color .15s,background-color .15s}
 }
 @media (max-width:860px){
 .pg{font-size:17px}
@@ -75,12 +69,10 @@ body{margin:0;background:#FFFFFF}
 .h2{font-size:27px}
 }
 
-.crumb{display:flex;flex-wrap:wrap;align-items:center;gap:0 10px;font-size:16px;color:var(--mut)}
-.crumb a{display:inline-flex;align-items:center;min-height:44px;color:var(--mut)}
-.crumb a:hover{color:var(--ink)}
-.ahead{padding:clamp(14px,2vw,24px) 0 clamp(40px,5vw,64px)}
-.kick{margin-top:clamp(16px,2.6vw,36px);font-size:17px;color:var(--mut)}
-.ahead h1{margin-top:10px;font:400 clamp(40px,5.6vw,72px)/1.03 'Newsreader',Georgia,serif;letter-spacing:-.02em}
+.back{display:inline-flex;align-items:center;min-height:44px;font-size:16px;color:var(--mut)}
+.ahead{padding:clamp(20px,3vw,36px) 0 clamp(40px,5vw,64px)}
+.kick{margin-top:clamp(20px,3vw,40px);font-size:17px;color:var(--mut)}
+.ahead h1{margin-top:10px;font:400 clamp(44px,5.6vw,72px)/1.03 'Newsreader',Georgia,serif;letter-spacing:-.02em}
 .stand{margin-top:22px;font:400 clamp(22px,2.3vw,28px)/1.38 'Newsreader',Georgia,serif;max-width:27em}
 .by{margin-top:22px;font-size:16px;color:var(--mut)}
 .art{display:grid;grid-template-columns:minmax(0,700px) 248px;column-gap:72px;align-items:start;border-top:1px solid var(--rule);padding:clamp(36px,4.5vw,60px) 0 clamp(52px,6.5vw,88px)}
@@ -89,7 +81,6 @@ body{margin:0;background:#FFFFFF}
 .body p{margin-top:14px}
 .body ul.built{margin-top:16px;border-top:1px solid var(--rule)}
 .body ul.built li{border-bottom:1px solid var(--rule);padding:12px 0}
-.body ul.built b{font-weight:600}
 .pull{margin:clamp(40px,4.5vw,56px) 0 0;padding-left:22px;border-left:2px solid var(--ac)}
 .pull p{margin:0;font:italic 400 clamp(26px,2.9vw,34px)/1.25 'Newsreader',Georgia,serif}
 .pull footer{margin-top:10px;font-size:16px;color:var(--mut)}
@@ -97,28 +88,29 @@ body{margin:0;background:#FFFFFF}
 .side dl div{border-bottom:1px solid var(--rule);padding:12px 0}
 .side dt{font-size:15px;color:var(--mut)}
 .side dd{font-size:17px;line-height:1.45;font-weight:500;margin-top:1px}
-.src{margin-top:16px}
 .src li{border-bottom:1px solid var(--rule);padding:13px 0}
 .src li:first-child{border-top:1px solid var(--rule)}
-.src a{display:inline-block;padding:6px 0;margin:-6px 0}
 .src .m{display:block;font-size:16px;color:var(--mut)}
+@media (max-width:980px){
+.art{grid-template-columns:minmax(0,1fr);row-gap:40px}
+.side{order:-1;max-width:700px}
+}
+.crumb{display:flex;flex-wrap:wrap;align-items:center;gap:0 10px;font-size:16px;color:var(--mut)}
+.crumb a{display:inline-flex;align-items:center;min-height:44px;color:var(--mut)}
+.crumb a:hover{color:var(--ink)}
 .pn{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 32px;border-top:1px solid var(--rule)}
 .pn a{display:block;padding:22px 0 26px;text-decoration:none;color:var(--ink);min-height:44px}
 .pn a.nx{text-align:right}
 .pn .l{display:block;font-size:15px;color:var(--mut)}
 .pn .n{display:block;font:400 24px/1.25 'Newsreader',Georgia,serif;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;text-decoration-color:#B9BEC6}
 .pn a:hover .n{color:var(--ac);text-decoration-color:var(--ac)}
-@media (max-width:980px){
-.art{grid-template-columns:minmax(0,1fr);row-gap:40px}
-.side{order:-1;max-width:700px}
-}
 @media (max-width:560px){
 .pn{grid-template-columns:minmax(0,1fr)}
 .pn a.nx{text-align:left;border-top:1px solid var(--rule)}
 }
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "ERPNext Schools", "description": "A case study by Neil Trini Lasrado: building ERPNext Schools at Frappe, running it at Shishuvan School and merging it into ERPNext as the Education module.", "url": "https://neillasrado.github.io/work/erpnext-schools/", "mainEntityOfPage": "https://neillasrado.github.io/work/erpnext-schools/", "image": "https://neillasrado.github.io/images/og.png", "dateModified": "2026-11-30", "inLanguage": "en-GB", "author": {"@id": "https://neillasrado.github.io/#person", "@type": "Person", "name": "Neil Trini Lasrado", "url": "https://neillasrado.github.io/"}, "about": {"@type": "SoftwareSourceCode", "name": "ERPNext Schools", "codeRepository": "https://github.com/frappe/schools", "programmingLanguage": "Python", "author": {"@id": "https://neillasrado.github.io/#person", "@type": "Person", "name": "Neil Trini Lasrado"}}}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://neillasrado.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Case studies", "item": "https://neillasrado.github.io/#work"}, {"@type": "ListItem", "position": 3, "name": "ERPNext Schools", "item": "https://neillasrado.github.io/work/erpnext-schools/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "ERPNext Schools", "url": "https://neillasrado.github.io/work/erpnext-schools/", "dateModified": "2026-11-30", "author": {"@type": "Person", "@id": "https://neillasrado.github.io/#person", "name": "Neil Trini Lasrado"}, "image": "https://neillasrado.github.io/images/og.png"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://neillasrado.github.io/"}, {"@type": "ListItem", "position": 2, "name": "ERPNext Schools", "item": "https://neillasrado.github.io/work/erpnext-schools/"}]}</script>
 </head>
 <body>
 <div class="pg" style="--ac: #1F3A8A">
@@ -128,7 +120,7 @@ body{margin:0;background:#FFFFFF}
 <a class="mark" href="/">Neil Trini Lasrado</a>
 <div class="navl">
 <a href="/#work">Work</a>
-<a href="/#speaking">Speaking</a>
+<a href="/#how-i-work">How I work</a>
 <a href="/#writing">Writing</a>
 <a href="/now/">Now</a>
 <a href="/#contact">Contact</a>
@@ -142,51 +134,41 @@ body{margin:0;background:#FFFFFF}
 <nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/#work">Case studies</a></nav>
 <p class="kick">Case study</p>
 <h1>ERPNext Schools</h1>
-<p class="stand">I started ERPNext Schools at Frappe in 2015, ran it at Shishuvan School in Mumbai, and in 2016 merged it into ERPNext, where it became the Education module.</p>
-<p class="by">By Neil Trini Lasrado, its creator and Tech Lead at Frappe. 2015 to 2017.</p>
+<p class="stand">I started ERPNext Schools at Frappe in September 2015 and merged it into ERPNext in July 2016. It is now the Frappe Education app.</p>
+<p class="by">By Neil Trini Lasrado, its creator and Tech Lead. 2015 to 2017.</p>
 </div>
 </header>
 
 <div class="wrap">
 <div class="art">
 <div class="body">
-<h2>Context</h2>
-<p>Frappe makes ERPNext, the open source ERP, and I worked there from 2014 to 2017, first as a software developer and then as Tech Lead. ERPNext Schools began in 2015 as a separate app on the same framework.</p>
+<h2>Why</h2>
+<p>In <a href="https://frappe.io/blog/development/schools-deserve-better-management-software">my 2016 post</a> I wrote that existing school software was "either expensive or needlessly complex". I started an open source alternative on the Frappe framework in September 2015. It was implemented at Shishuvan School in Mumbai, as <a href="https://www.slideshare.net/KanchanChauhan9/open-day-august-2016">Frappe's Open Day slides from August 2016</a> record.</p>
 
-<h2>The problem</h2>
-<p>Schools were running admissions, fees, timetables and exams on spreadsheets and closed, expensive software. An open source alternative on the same framework as ERPNext would let a school run its academics and its accounts in one place.</p>
-
-<blockquote class="pull">
-<p>Schools deserve better management software.</p>
-<footer>The title of my 2016 post. <a href="https://frappe.io/blog/development/schools-deserve-better-management-software">Read it on the Frappe blog</a></footer>
-</blockquote>
-
-<h2>What I did</h2>
+<h2>What I built</h2>
 <ul class="built">
-<li>Built students, guardians, programs and enrolment, from applicant to student.</li>
-<li>Built course scheduling, student groups and attendance.</li>
-<li>Built assessments, grading scales and the result tool, described in <a href="https://frappe.io/blog/ERPNext%20Features/manage-student-assessments-using-erpnext">Manage student assessments using ERPNext</a>.</li>
-<li>Tied fees into ERPNext accounting.</li>
-<li>Implemented it at Shishuvan School in Mumbai, the first school to run on it.</li>
+<li>Students, guardians, programs and enrolment, from applicant to student.</li>
+<li>Course scheduling, student groups and attendance.</li>
+<li>Assessments, grading scales and the result tool, described in <a href="https://frappe.io/blog/ERPNext%20Features/manage-student-assessments-using-erpnext">Manage student assessments using ERPNext</a>.</li>
+<li>Fees, tied into ERPNext accounting.</li>
 </ul>
-<p>In July 2016 I opened <a href="https://github.com/frappe/erpnext/pull/5791">frappe/erpnext#5791</a> to fold Schools into ERPNext, then moved the docs and demo across. Others at Frappe contributed too: the original repository holds 182 of my commits, and the next contributor has 15.</p>
 
-<h2>Outcome</h2>
-<ul class="built">
-<li>Merged into ERPNext in <b>July 2016</b>. The separate repository was archived.</li>
-<li>The module lives on today as <a href="https://github.com/frappe/education">frappe/education</a>.</li>
-<li><b>182 commits</b> of mine are in the original repository, and I count <b>51</b> education pull requests.</li>
-</ul>
-<p>The project was my talk at the ERPNext Conference in 2016. <a href="https://www.youtube.com/watch?v=f-3XcUFB1uY">Watch it on YouTube</a>.</p>
+<h2>The merge</h2>
+<p>In July 2016 I opened <a href="https://github.com/frappe/erpnext/pull/5791">frappe/erpnext#5791</a> to fold Schools into ERPNext. It is now the Frappe Education app, <a href="https://github.com/frappe/education">frappe/education</a>.</p>
+
+<h2>The evidence</h2>
+<p>The <a href="https://github.com/frappe/schools">original repository</a> holds 182 of my commits. The next contributor has 15.</p>
+<p>I presented the project at the ERPNext Conference in 2016. <a href="https://www.youtube.com/watch?v=f-3XcUFB1uY">Watch the talk on YouTube</a>.</p>
 
 <h2 id="sources">Sources</h2>
-<ul class="src">
+<ul class="src" style="margin-top: 16px">
 <li><a href="https://www.youtube.com/watch?v=f-3XcUFB1uY">Talk: ERPNext for Schools, ERPNext Conference 2016</a><span class="m">YouTube</span></li>
 <li><a href="https://github.com/frappe/schools">frappe/schools, the original repository</a><span class="m">GitHub</span></li>
+<li><a href="https://www.slideshare.net/KanchanChauhan9/open-day-august-2016">Frappe Open Day, August 2016: the Shishuvan implementation</a><span class="m">SlideShare</span></li>
 <li><a href="https://github.com/frappe/erpnext/pull/5791">Merge pull request #5791</a><span class="m">GitHub</span></li>
-<li><a href="https://github.com/frappe/education">frappe/education, the module today</a><span class="m">GitHub</span></li>
-<li><a href="https://frappe.io/blog/development/schools-deserve-better-management-software">Schools deserve better management software, 9 May 2016</a><span class="m">Frappe blog</span></li>
+<li><a href="https://github.com/frappe/education">frappe/education, the app today</a><span class="m">GitHub</span></li>
 <li><a href="https://frappe.io/blog/announcements/talks-from-erpnext-conference-2016">Talks from ERPNext Conference 2016</a><span class="m">Frappe blog</span></li>
+<li><a href="https://frappe.io/blog/development/schools-deserve-better-management-software">Schools deserve better management software, 9 May 2016</a><span class="m">Frappe blog</span></li>
 </ul>
 </div>
 
@@ -194,13 +176,11 @@ body{margin:0;background:#FFFFFF}
 <h2 id="facts-h">In brief</h2>
 <dl>
 <div><dt>Role</dt><dd>Creator and Tech Lead</dd></div>
-<div><dt>Years</dt><dd>2015 to 2017</dd></div>
-<div><dt>Organisation</dt><dd>Frappe, makers of ERPNext</dd></div>
-<div><dt>First school</dt><dd>Shishuvan School, Mumbai</dd></div>
+<div><dt>Built at</dt><dd>Frappe, makers of ERPNext</dd></div>
+<div><dt>Implemented at</dt><dd>Shishuvan School, Mumbai</dd></div>
 <div><dt>Outcome</dt><dd>Merged into ERPNext, July 2016</dd></div>
 <div><dt>Lives on as</dt><dd><a href="https://github.com/frappe/education">frappe/education</a></dd></div>
 <div><dt>My commits to frappe/schools</dt><dd>182. The next contributor has 15.</dd></div>
-<div><dt>Education pull requests</dt><dd>51</dd></div>
 </dl>
 </aside>
 </div>
@@ -214,9 +194,9 @@ body{margin:0;background:#FFFFFF}
 <section class="sec" id="contact" aria-labelledby="contact-h">
 <div class="wrap">
 <h2 class="h2" id="contact-h">Contact</h2>
-<p class="say" style="margin-top: 16px">I'm open to talking about product for manufacturing and AI vision, about building on Frappe and ERPNext, and about speaking at your event.</p>
+<p class="say" style="margin-top: 16px">I'm open to talking about product for manufacturing and AI visual inspection, about building on Frappe and ERPNext, and about speaking at your event.</p>
 <div class="links">
-<a class="btn" href="https://calendly.com/meet_neil/book">Book a call</a>
+<a class="btn" href="https://www.linkedin.com/in/neillasrado/">Message me on LinkedIn</a>
 <a href="/#work">All case studies</a>
 <a href="/">Home</a>
 </div>
