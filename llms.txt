@@ -46,7 +46,6 @@ The site is written in Neil's first person. Figures link to public sources.
 - Organised the first Mumbai Hackathon, 26 and 27 March 2016, with Don Bosco Institute of Technology: https://discuss.frappe.io/t/mumbai-hackathon-2016/10635
 - 17 teams and 11 open source apps at the first Mumbai Hackathon: https://www.slideshare.net/slideshow/frapp-open-day-presentations-march-2016-60773136/60773136
 - Later Mumbai Hackathon editions: 2017 https://discuss.frappe.io/t/mumbai-hackathon-2017/20306, 2018 https://discuss.frappe.io/t/mumbai-hackathon-2018/33729, 2019 https://discuss.frappe.io/t/mumbai-hackathon-2019/46147
-- Bloomstack raised $406,437 through Regulation Crowdfunding: https://www.sec.gov/Archives/edgar/data/1845561/000167025422000159/primary_doc.xml
 - Bloomstack's METRC client: https://github.com/Bloomstack/python-metrc
 - Pranali on GitHub: https://github.com/RotaractIndia/pranali_reloaded
 - Pranali, his 2015 post on rebuilding it: https://frappe.io/blog/engineering/erp-for-non-profit
