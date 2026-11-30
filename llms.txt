@@ -29,7 +29,7 @@ The site is written in Neil's first person. Every factual claim links to a publi
 
 - Named as Head of Product, SwitchOn: https://luma.com/rgudia2v
 - SwitchOn's published customers include Unilever, Procter & Gamble, Hyundai, Bosch, Maruti Suzuki and ITC: https://trust.switchon.io/trusted-by
-- SwitchOn raised an $8M pre-Series B in July 2026; DeepInspect runs on more than 170 production lines in over 60 factories, by the company's figures: https://inc42.com/buzz/physical-ai-startup-switchon-raises-8-mn-to-scale-manufacturing-inspection/
+- SwitchOn raised an $8M pre-Series B in July 2026; DeepInspect runs on more than 170 production lines in over 60 factories: https://inc42.com/buzz/physical-ai-startup-switchon-raises-8-mn-to-scale-manufacturing-inspection/
 - 266 merged pull requests to ERPNext, 2014 to 2018: https://github.com/frappe/erpnext/pulls?q=is%3Apr+author%3AneilLasrado+is%3Amerged
 - ERPNext Schools, original repository: https://github.com/frappe/schools
 - ERPNext Schools merged into ERPNext in July 2016: https://github.com/frappe/erpnext/pull/5791
