@@ -2,11 +2,11 @@
 
 > Neil Trini Lasrado (also known as Neil Lasrado) is Head of Product at SwitchOn in Bengaluru, India, which makes DeepInspect, AI visual inspection for manufacturing. From 2014 to 2017 he worked at Frappe on ERPNext, the open source ERP, where he built ERPNext Schools (merged into ERPNext in 2016) and was conference manager for ERPNext Conference 2016. From 2017 to 2022 he led engineering in India for DigiThinkIt and then Bloomstack, which built track-and-trace and compliance software for US cannabis businesses on Frappe and ERPNext. He rewrote Pranali, an open source ERP for Rotaract districts in India, in 2015.
 
-The site is written in Neil's first person, with a third-person bio for event organisers on the home page. Every factual claim links to a public source. Figures are as of November 2026.
+The site is written in Neil's first person. Every factual claim links to a public source. Figures are as of November 2026.
 
 ## Pages
 
-- [Home](https://neillasrado.github.io/): profile, case studies, how I work, writing and talks, career, organiser bio and contact
+- [Home](https://neillasrado.github.io/): profile, case studies, how I work, writing and talks, career and contact
 - [Now](https://neillasrado.github.io/now/): what he is working on, dated
 - [DeepInspect at SwitchOn](https://neillasrado.github.io/work/switchon/): his work as Head of Product on AI visual inspection
 - [Track and trace at Bloomstack](https://neillasrado.github.io/work/bloomstack/): leading Bloomstack's India engineering team
