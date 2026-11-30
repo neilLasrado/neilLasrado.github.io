@@ -145,6 +145,61 @@ body{margin:0;background:#FFFFFF}
 .facts.brief{margin-top:0}
 .facts.brief li{font-size:17px;line-height:1.6;padding:13px 0}
 .grp-note{margin-top:10px;padding-bottom:10px;font-size:16px;color:var(--mut)}
+/* Phone layout: fewer rules, grouped cards, tighter rhythm */
+@media (max-width:600px){
+.pg{font-size:16.5px;line-height:1.6}
+.mark{font-size:19px;min-height:36px}
+.top nav{padding-top:4px;padding-bottom:2px}
+.navl a{min-height:40px}
+.sec{padding:40px 0}
+.h2{font-size:26px}
+.cols{row-gap:16px}
+.facts,.hiw li:first-child,.cv li:first-child,.src li:first-child,.body ul.built{border-top:0}
+.facts li,.hiw li,.cv li,.grp li,.src li,.body ul.built li,.side dl div{border-bottom:0}
+.facts li{padding:8px 0}
+.facts.brief li{padding:0;margin-top:14px;font-size:16.5px}
+.facts.brief li:first-child{margin-top:0}
+.hero{padding:24px 0 36px}
+.hero .cols{grid-template-columns:104px minmax(0,1fr);column-gap:16px;row-gap:0;align-items:center}
+.hero .cols > div{display:contents}
+.portrait{width:104px;grid-row:1 / span 2;border-radius:6px}
+.hero h1{font-size:34px;line-height:1.05;align-self:end}
+.role{margin-top:6px;font-size:15.5px;line-height:1.4;align-self:start}
+.hero .say,.hero .sum{grid-column:1 / -1}
+.hero .say{margin-top:24px;font-size:21px;text-wrap:pretty}
+.say,.stand{text-wrap:pretty}
+.sum{margin-top:16px;font-size:16px}
+.work-head{padding-bottom:20px}
+.case{background:#F6F7F8;border:0;border-radius:8px;padding:20px 18px;margin-bottom:12px;row-gap:4px}
+.case:last-child{padding-bottom:20px;margin-bottom:0}
+.case .meta{font-size:14.5px}
+.case h3{font-size:25px}
+.case .facts{margin-top:14px}
+.case .facts li{font-size:15px;padding:6px 0}
+.case p.more{margin-top:10px;font-size:16px;font-weight:500}
+.hiw li{padding:14px 0}
+.hiw h3{font-size:21px}
+.hiw p{font-size:16px;margin-top:4px}
+.cv li,.grp li{padding:10px 0}
+.cv .y,.grp .y{font-size:14px;line-height:1.5}
+.cv .o,.grp .m{font-size:15px}
+.grp .ti{font-size:19px}
+.grp + .grp{margin-top:32px}
+.ahead{padding:8px 0 32px}
+.ahead h1{font-size:38px}
+.stand{font-size:21px}
+.art{padding:32px 0 44px;row-gap:32px}
+.side{background:#F6F7F8;border-radius:8px;padding:18px}
+.side h2{border-bottom:0;padding-bottom:4px}
+.side dl{display:grid;grid-template-columns:1fr 1fr;gap:12px 16px}
+.side dl div{padding:0}
+.side dd{font-size:15.5px}
+.body h2{font-size:26px;margin-top:36px}
+.body ul.built li{padding:8px 0}
+.src li{padding:8px 0}
+.pull p{font-size:24px}
+.pn .n{font-size:21px}
+}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfilePage", "@id": "https://lasrado.net/", "url": "https://lasrado.net/", "dateModified": "2026-11-30", "mainEntity": {"@type": "Person", "@id": "https://lasrado.net/#person", "name": "Neil Trini Lasrado", "givenName": "Neil", "additionalName": "Trini", "familyName": "Lasrado", "alternateName": ["Neil Lasrado", "neilLasrado"], "description": "Head of Product at SwitchOn, Bengaluru. Previously worked on ERPNext at Frappe and led engineering in India for Bloomstack.", "url": "https://lasrado.net/", "mainEntityOfPage": {"@type": "ProfilePage", "@id": "https://lasrado.net/"}, "image": {"@type": "ImageObject", "url": "https://lasrado.net/images/neil.jpg", "width": 1200, "height": 1200, "caption": "Portrait of Neil Trini Lasrado"}, "jobTitle": "Head of Product", "hasOccupation": {"@type": "Occupation", "name": "Product manager", "occupationLocation": {"@type": "City", "name": "Bengaluru"}}, "worksFor": {"@type": "Organization", "name": "SwitchOn", "legalName": "Abee Research Labs Pvt Ltd", "url": "https://switchon.io"}, "alumniOf": [{"@type": "Organization", "name": "Frappe Technologies", "url": "https://frappe.io"}, {"@type": "Organization", "name": "Bloomstack", "url": "https://github.com/Bloomstack"}], "address": {"@type": "PostalAddress", "addressLocality": "Bengaluru", "addressCountry": "IN"}, "knowsAbout": ["Product management", "AI visual inspection", "Machine vision", "ERPNext", "Frappe Framework", "Open source software", "Track and trace compliance"], "sameAs": ["https://github.com/neilLasrado", "https://www.linkedin.com/in/neillasrado/", "https://twitter.com/neillasrado", "https://www.slideshare.net/NeilLasrado", "https://discuss.frappe.io/u/neillasrado"]}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "url": "https://lasrado.net/", "name": "Neil Trini Lasrado", "alternateName": "Neil Lasrado", "inLanguage": "en-GB"}</script>
