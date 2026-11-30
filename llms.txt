@@ -6,7 +6,7 @@ The site is written in Neil's first person. Every factual claim links to a publi
 
 ## Pages
 
-- [Home](https://lasrado.net/): profile, case studies, how I work, writing and talks, career and contact
+- [Home](https://lasrado.net/): profile, case studies, writing and talks, career and contact
 - [Now](https://lasrado.net/now/): what he is working on, dated
 - [DeepInspect at SwitchOn](https://lasrado.net/work/switchon/): his work as Head of Product on AI visual inspection, since August 2022
 - [Track and trace at Bloomstack](https://lasrado.net/work/bloomstack/): running the India tech team for DigiThinkIt and Bloomstack, 2017 to 2022
