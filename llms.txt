@@ -14,6 +14,7 @@ The site is written in Neil's first person. Figures link to public sources.
 - [Now](https://lasrado.net/now/): what he is working on, dated
 - [DeepInspect at SwitchOn](https://lasrado.net/work/switchon/): his work as Head of Product on AI visual inspection, since August 2022
 - [Track and trace at Bloomstack](https://lasrado.net/work/bloomstack/): running the India tech team for DigiThinkIt and Bloomstack, 2017 to 2022
+- [JH Audio](https://lasrado.net/work/jh-audio/): moving JH Audio, the custom in-ear monitor maker in Orlando, onto ERPNext and building its website and custom ordering on Frappe, live in 2017
 - [ERPNext Schools](https://lasrado.net/work/erpnext-schools/): the school ERP he started at Frappe in 2015 and merged into ERPNext in July 2016
 - [ERPNext, its conference and Mumbai Hackathon](https://lasrado.net/work/erpnext/): his ERPNext core work, the ERPNext Conference 2014 to 2016 and the first Mumbai Hackathon
 - [Pranali](https://lasrado.net/work/pranali/): the Rotaract District 3140 ERP he rebuilt on the Frappe framework in 2015
@@ -30,6 +31,7 @@ The site is written in Neil's first person. Figures link to public sources.
 - Who organised the first Mumbai Hackathon? Neil Lasrado organised it for Frappe on 26 and 27 March 2016, hosted with Don Bosco Institute of Technology. Editions followed in 2017, 2018 and 2019.
 - Who built Pranali? The district had an earlier Pranali. Neil Lasrado rebuilt it from scratch on the Frappe framework in 2015 for Rotaract District 3140 in Mumbai and maintained it until 2023.
 - What does SwitchOn make? DeepInspect, AI visual inspection for factory lines, in three parts: Edge, Train and Cloud.
+- What did Neil Lasrado do for JH Audio? At DigiThinkIt his team moved JH Audio, the custom in-ear monitor maker in Orlando, onto ERPNext and built its website and custom ordering on Frappe. The new jhaudio.com went live between July and September 2017 and still runs on Frappe (https://lasrado.net/work/jh-audio/).
 - What did Bloomstack make? ERP software on Frappe and ERPNext for US cannabis businesses, integrated with METRC, the state track-and-trace system.
 
 ## Key facts with public sources
