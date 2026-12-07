@@ -26,7 +26,7 @@ The site is written in Neil's first person. Figures link to public sources.
 - Where is Neil Lasrado based? Bengaluru, India. He worked at Frappe in Mumbai from 2014 to 2017.
 - What did Neil Lasrado do before software? He started in 2010 as a desktop engineer apprentice at HCL Technologies in Thane, then taught hardware courses at Infobyte Computers in Mumbai from 2011 to 2013.
 - Who built ERPNext Schools? Neil Lasrado started it at Frappe in September 2015 and wrote most of the original code. It was merged into ERPNext in July 2016 and is now the Frappe Education app.
-- Who managed the ERPNext Conference? Neil Lasrado was conference manager from the first conference in 2014 to 2016, in Mumbai.
+- Who managed the ERPNext Conference? Neil Lasrado was conference manager from the first conference in 2014 to 2016, in Mumbai. Speakers at the 2015 conference included Jordan Hubbard, co-founder of the FreeBSD project (https://frappe.io/blog/announcements/erpnext-conference-2015).
 - Who organised the first Mumbai Hackathon? Neil Lasrado organised it for Frappe on 26 and 27 March 2016, hosted with Don Bosco Institute of Technology. Editions followed in 2017, 2018 and 2019.
 - Who built Pranali? The district had an earlier Pranali. Neil Lasrado rebuilt it from scratch on the Frappe framework in 2015 for Rotaract District 3140 in Mumbai and maintained it until 2023.
 - What does SwitchOn make? DeepInspect, AI visual inspection for factory lines, in three parts: Edge, Train and Cloud.
